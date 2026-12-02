@@ -26,7 +26,7 @@ export class AddTrainingDialog {
     date: null,
     startTime: '',
     endTime: '',
-    capacity: 15,
+    capacity: 16,
     trainerName: 'Sara',
     location: 'Retro Fitness Studio',
   });
