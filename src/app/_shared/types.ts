@@ -311,7 +311,7 @@ export enum PurchaseType {
   Package12 = 1,
   Package6 = 2,
   SingleSessions = 3,
-  Package16 = 4,
+  Package8 = 4,
 }
 
 export interface MembershipHistoryResponse {
